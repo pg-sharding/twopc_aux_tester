@@ -17,6 +17,9 @@
 
 PG_MODULE_MAGIC;
 
+void _PG_init(void);
+void _PG_fini(void);
+
 /* GUC variables */
 static bool twopc_aux_tester_enabled = true;
 static bool twopc_aux_tester_error_on_prepare = false;
